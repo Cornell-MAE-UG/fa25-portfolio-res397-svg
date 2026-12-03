@@ -2,6 +2,8 @@
 layout: project
 title: "MAE 4300 Reflection Essay"
 subtitle: "Boeing 737 MAX And Engineering Ethics"
+image: assets/images/materials-final/MAXnormalwithmark.png
+tags: [materials, fem, analysis]
 ---
 The two Boeing 737 MAX crashes killed 346 people, and the main lesson I took from them is that a design can pass certification and still be unsafe. On both Lion Air 610 and Ethiopian 302, a flight control software called MCAS repeatedly pushed the nose down after reading bad data from a single angle of attack sensor. Over Weeks 7 to 9 of MAE 4300 I worked through this case using the Luegenbiehl framework. This essay pulls that work together and finishes with the last two steps, practical constraints and how the problems could have been avoided.
 In Week 7 I selected three ethical questions that investigate what directly led to the crashes.
